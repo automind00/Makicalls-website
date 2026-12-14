@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Cookie, X } from "lucide-react";
 import { setConsent } from "@/lib/consent";
@@ -21,6 +22,8 @@ import { useConsent } from "@/lib/use-consent";
  */
 export default function CookieBanner() {
   const consent = useConsent();
+  // /kart sayfalarında altta sabit CTA çubuğu var; banner onun üstünde dursun
+  const aboveCta = usePathname()?.startsWith("/kart");
 
   // SSR ve karar verilmiş durum → banner görünmez
   if (consent !== null) return null;
@@ -36,7 +39,11 @@ export default function CookieBanner() {
         exit={{ y: 100, opacity: 0 }}
         transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
         className="fixed bottom-0 left-0 right-0 z-[100] p-3 sm:p-5"
-        style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
+        style={{
+          paddingBottom: aboveCta
+            ? "calc(92px + env(safe-area-inset-bottom))"
+            : "max(0.75rem, env(safe-area-inset-bottom))",
+        }}
         role="dialog"
         aria-labelledby="cookie-banner-title"
         aria-describedby="cookie-banner-desc"

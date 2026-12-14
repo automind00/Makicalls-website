@@ -30,7 +30,7 @@ export default function StickyMobileCta() {
   const consentDecided = consent !== null;
 
   // /admin sayfasında hiç render etme
-  const isExcluded = pathname?.startsWith("/admin");
+  const isExcluded = pathname?.startsWith("/admin") || pathname?.startsWith("/kart"); // /kart kendi CTA çubuğunu kullanır
 
   useEffect(() => {
     if (isExcluded) return;
