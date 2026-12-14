@@ -4,7 +4,7 @@ import Footer from "@/components/sections/footer";
 import PostCard from "@/components/blog/post-card";
 import { getSortedPosts } from "@/lib/blog";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 const PAGE_URL = `${SITE_URL}/blog`;
 const PAGE_TITLE = "Blog — AI Çağrı Merkezi ve Otomasyon Yazıları";
 const PAGE_DESCRIPTION =

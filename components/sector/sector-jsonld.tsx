@@ -1,6 +1,6 @@
 import type { SectorConfig } from "@/lib/sectors";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 
 export default function SectorJsonLd({ sector }: { sector: SectorConfig }) {
   const pageUrl = sector.legacyHref

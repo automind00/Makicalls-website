@@ -9,7 +9,7 @@ import PostCard from "@/components/blog/post-card";
 import PostJsonLd from "@/components/blog/post-jsonld";
 import { POSTS, POSTS_BY_SLUG } from "@/lib/blog";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 
 interface Params {
   slug: string;

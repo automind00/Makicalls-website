@@ -522,7 +522,7 @@ export default function DashboardMockup() {
               </div>
               <div className="ml-4 flex-1 max-w-md mx-auto">
                 <div className="px-3 py-1 rounded-md bg-white/[0.03] border border-white/5 text-[10px] text-slate-500 text-center truncate">
-                  panel.makicalls.com / demo-klinik
+                  panel.makicallsai.com / demo-klinik
                 </div>
               </div>
               <div className="w-12" />

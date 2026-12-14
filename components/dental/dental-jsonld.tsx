@@ -1,7 +1,7 @@
 import React from "react";
 import { dentalFaqJsonLd } from "./dental-faq";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 
 export default function DentalJsonLd() {
   const data = {

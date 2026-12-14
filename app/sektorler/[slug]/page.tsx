@@ -14,7 +14,7 @@ import SectorPilotForm from "@/components/sector/sector-pilot-form";
 import SectorJsonLd from "@/components/sector/sector-jsonld";
 import { SECTORS, SECTORS_BY_SLUG } from "@/lib/sectors";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 
 interface Params {
   slug: string;

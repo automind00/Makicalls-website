@@ -3,7 +3,7 @@ import Navbar from "@/components/sections/navbar";
 import Footer from "@/components/sections/footer";
 import SectorShowcase from "@/components/sections/sector-showcase";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 const PAGE_URL = `${SITE_URL}/sektorler`;
 const PAGE_TITLE = "Sektörler — Sektöre Özel AI Müşteri Asistanları";
 const PAGE_DESCRIPTION =

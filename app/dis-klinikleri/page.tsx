@@ -12,7 +12,7 @@ import DentalFaq from "@/components/dental/dental-faq";
 import PilotForm from "@/components/dental/pilot-form";
 import DentalJsonLd from "@/components/dental/dental-jsonld";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 const PAGE_URL = `${SITE_URL}/dis-klinikleri`;
 const PAGE_TITLE = "İstanbul Diş Klinikleri İçin AI Resepsiyonist";
 const PAGE_DESCRIPTION =

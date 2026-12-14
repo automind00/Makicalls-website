@@ -1,6 +1,6 @@
 import { faqItems } from "@/components/sections/faq-data";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 const LOGO_URL = `${SITE_URL}/logo`; // 512x512 PNG endpoint
 
 const organization = {

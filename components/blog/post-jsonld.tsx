@@ -1,6 +1,6 @@
 import type { BlogPost } from "@/lib/blog";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 
 export default function PostJsonLd({ post }: { post: BlogPost }) {
   const url = `${SITE_URL}/blog/${post.slug}`;

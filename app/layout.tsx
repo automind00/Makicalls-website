@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 const SITE_NAME = "MakiCalls";
 const SITE_TITLE = "MakiCalls — AI Çağrı Merkezi & Türkçe Sesli Asistan";
 const SITE_DESCRIPTION =

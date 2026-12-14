@@ -34,7 +34,7 @@ const LinkedinIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 const PAGE_URL = `${SITE_URL}/hakkimizda`;
 const PAGE_TITLE =
   "Hakkımızda — Türkiye'nin AI Çağrı Merkezi Platformu";

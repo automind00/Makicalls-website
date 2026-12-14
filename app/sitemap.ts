@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { SECTORS } from "@/lib/sectors";
 import { POSTS } from "@/lib/blog";
 
-const SITE_URL = "https://makicalls.com";
+const SITE_URL = "https://makicallsai.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

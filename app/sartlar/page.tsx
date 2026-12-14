@@ -23,7 +23,7 @@ export default function SartlarPage() {
         <h2>1. Tanımlar</h2>
         <ul>
           <li>
-            <strong>Site:</strong> makicalls.com adresinde yayınlanan web sitesi
+            <strong>Site:</strong> makicallsai.com adresinde yayınlanan web sitesi
           </li>
           <li>
             <strong>Hizmet:</strong> Şirket tarafından sunulan WhatsApp & Instagram chatbot, sesli
