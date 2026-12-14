@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, Check, PhoneCall, Plus } from "lucide-react";
 import KartCta from "@/components/kart/kart-cta";
 import KartMockup from "@/components/kart/kart-mockup";
+import { KartFounderSign } from "@/components/kart/kart-founder";
 import { KartLogo, SectorIcon } from "@/components/kart/kart-ui";
 import { KART_BY_SLUG, KART_FAQ, KART_SECTORS, KART_STEPS, kartPackages, kartWaLink } from "@/lib/kart";
 
@@ -182,10 +183,7 @@ export default async function KartSectorPage({ params }: { params: Promise<Param
           </Link>
         </section>
 
-        <section className="mt-12 text-center">
-          <p className="text-[22px] font-bold leading-tight">Önce taslağı görün.</p>
-          <p className="mt-2 text-sm text-zinc-400">İşletmenizin adını yazmanız yeterli; beğenmezseniz hiçbir ücret yok.</p>
-        </section>
+        <KartFounderSign />
 
         <footer className="mt-10 flex flex-wrap gap-x-4 gap-y-1 text-xs text-zinc-500">
           <Link href="/kart" className="hover:text-zinc-300">Diğer sektörler</Link>

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight, Clock, Gift, KeyRound } from "lucide-react";
 import KartCta from "@/components/kart/kart-cta";
+import { KartFounder } from "@/components/kart/kart-founder";
 import { KartLogo, SectorIcon } from "@/components/kart/kart-ui";
 import { KART_SECTORS, kartWaLink } from "@/lib/kart";
 
@@ -26,7 +26,7 @@ export default function KartPage() {
       <div className="relative mx-auto max-w-xl px-5">
         <header className="flex items-center justify-between pt-6">
           <KartLogo className="text-[26px]" />
-          <span className="text-xs text-zinc-400">Gaziantep</span>
+          <span className="text-xs text-zinc-400">Web sitesi hizmeti</span>
         </header>
 
         <section className="pt-12 pb-8">
@@ -70,20 +70,7 @@ export default function KartPage() {
           ))}
         </section>
 
-        <section className="mt-8 flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] p-4">
-          <Image
-            src="/kurucu-ekrem-hindioglu.png"
-            alt="Ekrem Hindioğlu"
-            width={64}
-            height={64}
-            className="h-16 w-16 shrink-0 rounded-full object-cover ring-2 ring-violet-500/40"
-          />
-          <div>
-            <p className="font-semibold">Ekrem Hindioğlu</p>
-            <p className="text-sm text-zinc-400">Kurucu · MakiCalls</p>
-            <p className="mt-1 text-sm leading-snug text-zinc-300">Gaziantep&apos;te işletmelerle yüz yüze çalışıyorum. Sorunuz olursa doğrudan bana yazın.</p>
-          </div>
-        </section>
+        <KartFounder />
 
         <footer className="mt-10 flex flex-wrap gap-x-4 gap-y-1 text-xs text-zinc-500">
           <Link href="/" className="hover:text-zinc-300">AI sesli asistan</Link>
