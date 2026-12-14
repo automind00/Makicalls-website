@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Check, PhoneCall, Plus } from "lucide-react";
 import KartCta from "@/components/kart/kart-cta";
+import KartMockup from "@/components/kart/kart-mockup";
 import { KartLogo, SectorIcon } from "@/components/kart/kart-ui";
 import { KART_BY_SLUG, KART_FAQ, KART_SECTORS, KART_STEPS, kartPackages, kartWaLink } from "@/lib/kart";
 
@@ -71,6 +72,8 @@ export default async function KartSectorPage({ params }: { params: Promise<Param
             Fiyatları gör ↓
           </a>
         </section>
+
+        <KartMockup s={s} />
 
         <Section eyebrow="Sitenizde" title="Neler olacak?">
           <ul className="space-y-2.5">

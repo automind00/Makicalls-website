@@ -21,6 +21,8 @@ export type KartSector = {
   requestSystem: string;
   /** WhatsApp mesajında geçecek ifade */
   waLabel: string;
+  /** Telefon maketi: örnek site başlığı, form başlığı, alanlar, buton */
+  mock: { brand: string; headline: string; form: string; fields: string[]; button: string };
 };
 
 const MAPS: KartFeature = {
@@ -53,6 +55,7 @@ export const KART_SECTORS: KartSector[] = [
     ],
     requestSystem: "Online randevu talep sistemi",
     waLabel: "güzellik / kuaför salonum",
+    mock: { brand: "Salon Lina", headline: "Güzelliğiniz özenle ellerimizde.", form: "Randevu al", fields: ["Hizmet: İpek kirpik", "Gün: Cumartesi", "Saat: 14.00"], button: "Randevu talebi gönder" },
   },
   {
     slug: "nakliyat",
@@ -74,6 +77,7 @@ export const KART_SECTORS: KartSector[] = [
     ],
     requestSystem: "Teklif talep sistemi (nereden–nereye, ev tipi, tarih)",
     waLabel: "nakliyat firmam",
+    mock: { brand: "Kartal Nakliyat", headline: "Taşınmayı bize bırakın.", form: "Ücretsiz fiyat teklifi", fields: ["Nereden: Şehitkamil", "Nereye: Şahinbey", "Ev tipi: 3+1 · 4. kat"], button: "Teklif iste" },
   },
   {
     slug: "servis",
@@ -81,7 +85,7 @@ export const KART_SECTORS: KartSector[] = [
     short: "Kombi & Klima Servis",
     icon: "servis",
     pain: "Arıza anında müşteri Google'da ilk çıkanı arıyor.",
-    fix: "Arıyan müşteri sizi bulsun, tek dokunuşla arasın ya da arıza kaydını bıraksın.",
+    fix: "Arayan müşteri sizi bulsun, tek dokunuşla arasın ya da arıza kaydını bıraksın.",
     features: [
       { title: "Arıza kaydı formu", desc: "Marka, semt ve arıza bilgisi; talep anında size ulaşır." },
       { title: "Hizmet ve marka listesi", desc: "Kombi, klima, petek, beyaz eşya — hangi markalara baktığınız net görünür." },
@@ -95,6 +99,7 @@ export const KART_SECTORS: KartSector[] = [
     ],
     requestSystem: "Arıza kaydı sistemi (marka, semt, arıza)",
     waLabel: "teknik servisim",
+    mock: { brand: "Usta Teknik", headline: "Kombiniz arızalı mı?", form: "Arıza kaydı", fields: ["Marka: Demirdöküm", "Semt: İbrahimli", "Arıza: Sıcak su gelmiyor"], button: "Servis çağır" },
   },
   {
     slug: "dis",
@@ -116,6 +121,7 @@ export const KART_SECTORS: KartSector[] = [
     ],
     requestSystem: "Online randevu talep sistemi",
     waLabel: "diş kliniğim",
+    mock: { brand: "Klinik Dent", headline: "Gülüşünüz için doğru adres.", form: "Randevu talebi", fields: ["Tedavi: Muayene", "Gün: Salı", "Saat: 10.30"], button: "Randevu talebi gönder" },
   },
   {
     slug: "emlak",
@@ -137,6 +143,7 @@ export const KART_SECTORS: KartSector[] = [
     ],
     requestSystem: "İlan bazlı talep sistemi",
     waLabel: "emlak ofisim",
+    mock: { brand: "Kale Emlak", headline: "Aradığınız ev burada.", form: "Bu evi görmek istiyorum", fields: ["İlan: 3+1 · Karataş", "Ad Soyad", "Telefon"], button: "Talep gönder" },
   },
   {
     slug: "oto",
@@ -158,6 +165,7 @@ export const KART_SECTORS: KartSector[] = [
     ],
     requestSystem: "Randevu / fiyat talep sistemi",
     waLabel: "oto servisim",
+    mock: { brand: "Hız Oto", headline: "Aracınız emin ellerde.", form: "Randevu / fiyat", fields: ["Araç: 2018 · Dizel", "Şikâyet: Fren sesi", "Gün: Pazartesi"], button: "Randevu iste" },
   },
   {
     slug: "yemek",
@@ -179,6 +187,7 @@ export const KART_SECTORS: KartSector[] = [
     ],
     requestSystem: "Rezervasyon talep sistemi",
     waLabel: "restoran / kafem",
+    mock: { brand: "Bahçe Kafe", headline: "Masanız hazır.", form: "Rezervasyon", fields: ["Kişi: 4", "Gün: Cuma", "Saat: 20.00"], button: "Rezervasyon yap" },
   },
   {
     slug: "diger",
@@ -200,6 +209,7 @@ export const KART_SECTORS: KartSector[] = [
     ],
     requestSystem: "Talep / randevu sistemi",
     waLabel: "işletmem",
+    mock: { brand: "İşletmeniz", headline: "Size en yakın çözüm.", form: "Talep formu", fields: ["Ad Soyad", "Telefon", "Talebiniz"], button: "Gönder" },
   },
 ];
 
