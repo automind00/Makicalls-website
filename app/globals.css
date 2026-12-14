@@ -171,3 +171,60 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: rgb(var(--brand) / 0.60);
 }
+
+/* ==========================================================================
+   PREMIUM KATMAN — kartvizit dili (gümüş + mor geçiş, ışık hareleri, cam kartlar)
+   Geri almak için bu bloğu silmek yeterli.
+   ========================================================================== */
+
+/* Sayfa boyunca ritmik mor ışık hareleri (her 1800px'de bir; mobil/masaüstü aynı) */
+html {
+  background-color: rgb(var(--bg-page));
+  background-image:
+    radial-gradient(44rem 24rem at 94% 28%, rgb(139 92 246 / 0.14), transparent 70%),
+    radial-gradient(38rem 22rem at 2% 76%, rgb(124 58 237 / 0.10), transparent 70%);
+  background-size: 100% 1800px, 100% 1800px;
+  background-repeat: repeat-y;
+}
+body { background: transparent; }
+body.min-h-full { background-color: transparent; }
+
+/* Bölümlerin düz siyah zeminleri şeffaf: hareler görünsün; "surface" bölümler hafif ayrışsın */
+main section[class*="--color-page"],
+main section[class*="bg-[#0a0a0a]"] { background-color: transparent; }
+main section[class*="--color-surface"] { background-color: rgb(255 255 255 / 0.018); }
+
+/* Başlıklar: kartvizitteki "Maki" gibi gümüş geçiş */
+main h2 {
+  background-image: linear-gradient(180deg, #ffffff 0%, #ececf1 50%, #a9a9b6 115%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+/* Başlık içindeki mor vurgular: "Calls" gibi parlak mordan koyu mora */
+main h2 .text-brand,
+main h2 .text-brand-soft {
+  background-image: linear-gradient(180deg, #c9b8ff 0%, #9b6bff 55%, #7c3aed 110%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Kartlar: üstten hafif aydınlanan cam yüzey + üzerine gelince mor kenar */
+main [class*="rounded"][class*="--color-surface"]:not(section):not([class*="bg-gradient"]),
+main [class*="rounded"][class*="--color-elevated"]:not(section):not([class*="bg-gradient"]) {
+  background-image: linear-gradient(180deg, rgb(255 255 255 / 0.045), rgb(255 255 255 / 0.008) 45%, transparent);
+  transition: border-color 0.25s ease;
+}
+@media (hover: hover) {
+  main [class*="rounded"][class*="--color-surface"][class*="border"]:not(section):hover,
+  main [class*="rounded"][class*="--color-elevated"][class*="border"]:not(section):hover {
+    border-color: rgb(139 92 246 / 0.38);
+  }
+}
+
+/* Yüzey tonları: nötr gri yerine hafif mor tonlu koyu */
+:root {
+  --bg-surface: 19 17 25;   /* #131119 */
+  --bg-elevated: 25 22 33;  /* #191621 */
+}

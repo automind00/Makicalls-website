@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Phone } from "lucide-react";
 import { getDemoPhone } from "@/lib/contact";
+import BrandWordmark from "@/components/brand-wordmark";
 import { track } from "@/components/analytics/google-analytics";
 
 export default function Navbar() {
@@ -61,6 +62,7 @@ export default function Navbar() {
   const navLinks: { label: string; id?: string; href?: string }[] = [
     { label: "Hizmetler", id: "hizmetler" },
     { label: "Sektörler", href: "/sektorler" },
+    { label: "Web Sitesi", href: "/kart" },
     { label: "Süreç", id: "surec" },
     { label: "SSS", id: "sss" },
     { label: "İletişim", id: "iletisim" },
@@ -101,9 +103,7 @@ export default function Navbar() {
             whileHover={{ scale: 1.02 }}
             aria-label="Ana sayfa"
           >
-            <span className="font-bold text-xl md:text-[22px] tracking-[-0.02em] leading-none text-[color:var(--color-fg)]">
-              Maki<span className="text-brand group-hover:text-brand-soft transition-colors">Calls</span>
-            </span>
+            <BrandWordmark className="text-xl md:text-[22px]" />
           </motion.button>
 
           {/* Desktop Links */}

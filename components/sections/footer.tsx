@@ -3,6 +3,7 @@ import React from "react";
 import Link from "next/link";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { getDemoPhone } from "@/lib/contact";
+import BrandWordmark from "@/components/brand-wordmark";
 
 const InstagramIcon = ({ className }: { className?: string }) => (
   <svg
@@ -53,6 +54,7 @@ const columns: { title: string; links: FooterLink[] }[] = [
       { label: "WhatsApp & Instagram Chatbot", href: "/#hizmetler" },
       { label: "Google Yorum Otomasyonu", href: "/#google-yorum" },
       { label: "Özel Otomasyon", href: "/#hizmetler" },
+      { label: "Web Sitesi Kurulumu", href: "/kart" },
       { label: "Süreç", href: "/#surec" },
       { label: "SSS", href: "/#sss" },
     ],
@@ -128,8 +130,8 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-12 gap-10 md:gap-8">
           {/* Brand + tagline + contact */}
           <div className="col-span-2 md:col-span-4">
-            <div className="font-bold text-2xl tracking-[-0.02em] text-[color:var(--color-fg)] mb-3">
-              Maki<span className="text-brand">Calls</span>
+            <div className="mb-3 pt-1">
+              <BrandWordmark className="text-2xl" />
             </div>
             <p className="text-sm text-[color:var(--color-fg-muted)] leading-relaxed mb-6 max-w-xs">
               Türkiye’nin AI çağrı merkezi ve Türkçe sesli asistan platformu. Telefonu cevaplayan yapay zeka, müşteriyi kaçırmayan otomasyon.

@@ -5,6 +5,7 @@ import Integrations from "@/components/sections/integrations";
 import Omnichannel from "@/components/sections/omnichannel";
 import Comparison from "@/components/sections/comparison";
 import Services from "@/components/sections/services";
+import WebsiteService from "@/components/sections/website-service";
 import Process from "@/components/sections/process";
 import DashboardMockup from "@/components/sections/dashboard-mockup";
 import GoogleReviews from "@/components/sections/google-reviews";
@@ -26,6 +27,7 @@ export default function Home() {
         <Omnichannel />
         <Comparison />
         <Services />
+        <WebsiteService />
         <Process />
         <DashboardMockup />
         <GoogleReviews />
