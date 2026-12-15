@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages -- 404 butonları bilerek düz <a>: yavaş bağlantıda istemci yönlendirmesi tepkisiz görünüyordu, tam sayfa yüklemesi tarayıcının yükleme çubuğunu gösterir. */
 import type { Metadata } from "next";
 import { ArrowRight, Home, CalendarDays, Compass } from "lucide-react";
 import Navbar from "@/components/sections/navbar";
