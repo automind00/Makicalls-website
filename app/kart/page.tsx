@@ -64,8 +64,11 @@ export default function KartPage() {
         <section className="grid items-center gap-10 pt-12 sm:pt-16 lg:grid-cols-[1.2fr_.8fr] lg:gap-16 lg:pt-20">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[.22em] text-violet-400">Web · Google · WhatsApp · QR</p>
-            <h1 className="kart-silver mt-4 text-[38px] font-semibold leading-[1.04] tracking-[-0.035em] sm:text-[54px] lg:text-[64px]">
-              İşletmeniz uyurken de <span className="kart-violet">müşteri</span> karşılasın.
+            <h1 className="mt-4 text-[38px] font-semibold leading-[1.04] tracking-[-0.035em] sm:text-[54px] lg:text-[64px]">
+              {/* Safari: gradyanlı yazılar iç içe değil, yan yana */}
+              <span className="kart-silver">İşletmeniz uyurken de </span>
+              <span className="kart-violet">müşteri</span>
+              <span className="kart-silver"> karşılasın.</span>
             </h1>
             <p className="mt-5 max-w-xl text-[16px] leading-relaxed text-zinc-400 sm:text-[17px]">
               Sektörünüzü seçin; işinize uygun çözümleri, size faydasını ve fiyatlarını tek sayfada görün.
