@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Spotlight } from "@/components/ui/spotlight";
 import { SplineScene } from "@/components/ui/splite";
 import { RevealText } from "@/components/ui/reveal-text";
-import { ArrowRight, MessageCircle, Mic, Bot, Globe, Phone, CalendarCheck, Check } from "lucide-react";
+import { ArrowRight, MessageCircle, Mic, Bot, Globe, Phone } from "lucide-react";
 import { track } from "@/components/analytics/google-analytics";
 
 // Full set masaüstü için; mobilde performance için az kullanılır.
@@ -70,78 +70,6 @@ function FloatingParticles({ count = PARTICLES.length }: { count?: number }) {
           transition={{ duration: p.duration, repeat: Infinity, delay: p.delay, ease: "easeInOut" }}
         />
       ))}
-    </div>
-  );
-}
-
-
-// 3D sahne (1,3 MB) yavaş bağlantıda dakika sürebiliyor: sağ sütun hiçbir zaman boş kalmasın diye
-// hemen görünen hafif kartlar. Sahne yüklenince robotun önünde, kenarlarda durur.
-const WAVE = [5, 9, 14, 8, 16, 11, 6, 13, 9, 15, 7, 10, 5];
-function HeroCallCards() {
-  const card =
-    "absolute rounded-2xl border border-white/10 bg-[#15121f]/80 backdrop-blur-md shadow-[0_20px_60px_-20px_rgba(0,0,0,0.8)]";
-  return (
-    <div className="pointer-events-none absolute inset-0 z-10" aria-hidden="true">
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.9 }}
-        className={`${card} top-[8%] right-0 w-[260px] p-4`}
-      >
-        <div className="flex items-center gap-2.5">
-          <span className="relative flex h-9 w-9 items-center justify-center rounded-full bg-emerald-500/15 text-emerald-400">
-            <Phone className="h-4 w-4" />
-            <span className="absolute inset-0 rounded-full ring-2 ring-emerald-400/40 animate-ping" />
-          </span>
-          <div className="min-w-0">
-            <p className="text-[13px] font-semibold text-white">Gelen arama</p>
-            <p className="text-[11px] text-white/50">AI asistan cevapladı · 00:42</p>
-          </div>
-        </div>
-        <div className="mt-3 flex h-5 items-center gap-[3px]">
-          {WAVE.map((h, i) => (
-            <span
-              key={i}
-              className="w-[3px] rounded-full bg-gradient-to-t from-brand to-brand-soft animate-pulse"
-              style={{ height: h, animationDelay: `${i * 90}ms` }}
-            />
-          ))}
-          <span className="ml-2 text-[11px] text-brand-soft">Türkçe konuşuyor…</span>
-        </div>
-      </motion.div>
-
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 1.3 }}
-        className={`${card} bottom-[16%] left-0 w-[250px] p-4`}
-      >
-        <div className="flex items-start gap-2.5">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand/20 text-brand-soft">
-            <CalendarCheck className="h-4 w-4" />
-          </span>
-          <div>
-            <p className="text-[13px] font-semibold text-white">Randevu oluşturuldu</p>
-            <p className="text-[11px] text-white/50">Perşembe 14:30 · takvime eklendi</p>
-          </div>
-        </div>
-      </motion.div>
-
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 1.7 }}
-        className={`${card} bottom-[3%] right-[6%] max-w-[270px] px-4 py-3`}
-      >
-        <p className="flex items-center gap-1.5 text-[11px] text-white/50">
-          <MessageCircle className="h-3.5 w-3.5 text-emerald-400" /> WhatsApp · 23:47
-        </p>
-        <p className="mt-1 text-[12.5px] text-white/85">&ldquo;Fiyat bilgisi alabilir miyim?&rdquo;</p>
-        <p className="mt-1.5 flex items-center gap-1 text-[11px] text-emerald-400">
-          <Check className="h-3.5 w-3.5" /> 4 saniyede yanıtlandı
-        </p>
-      </motion.div>
     </div>
   );
 }
@@ -306,7 +234,6 @@ export default function Hero() {
             className="relative h-[400px] sm:h-[500px] lg:h-[600px] w-full hidden md:block"
           >
             <div className="absolute inset-0 rounded-3xl bg-brand/8 blur-3xl" />
-            <HeroCallCards />
             <SplineScene
               scene="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"
               className="w-full h-full"
