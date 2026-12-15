@@ -4,7 +4,8 @@ import React, { useEffect, useMemo, useState } from "react";
 import { ArrowUpRight, CalendarDays } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const dayNames = ["PZR", "PZT", "SAL", "ÇAR", "PER", "CUM", "CMT"];
+// Türkiye'de hafta pazartesi başlar
+const dayNames = ["PZT", "SAL", "ÇAR", "PER", "CUM", "CMT", "PZR"];
 
 interface CalendarProps {
   selectedDate: Date | null;
@@ -100,7 +101,7 @@ export function Calendar({ selectedDate, onSelectDate, onBookClick }: CalendarPr
       todayDate: new Date().getDate(),
       todayMonth: new Date().getMonth(),
       todayYear: new Date().getFullYear(),
-      firstDayOfWeek: new Date(d.getFullYear(), d.getMonth(), 1).getDay(),
+      firstDayOfWeek: (new Date(d.getFullYear(), d.getMonth(), 1).getDay() + 6) % 7, // pazartesi = 0
       daysInMonth: new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(),
     };
   }, [viewDate]);
@@ -191,7 +192,7 @@ export function Calendar({ selectedDate, onSelectDate, onBookClick }: CalendarPr
             Randevu
           </span>
           <h2 className="mb-3 text-xl sm:text-2xl md:text-3xl font-bold text-[color:var(--color-fg)] tracking-tight leading-tight">
-            Makicalls&apos;ı 30 dakikada tanıyın
+            MakiCalls&apos;ı 30 dakikada tanıyın
           </h2>
           <p className="mb-5 text-[14px] sm:text-base text-[color:var(--color-fg-muted)] max-w-md leading-relaxed">
             Kliniğinize özel demo arama dinleyin, AI çağrı asistanını gerçek zamanlı test edelim. Uzun sözleşme yok, ön ödeme yok.

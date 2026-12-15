@@ -57,11 +57,12 @@ export default function Comparison() {
           className="relative rounded-3xl border border-[color:var(--color-border)] bg-[color:var(--color-elevated)] overflow-hidden shadow-[0_0_70px_-24px_rgb(var(--brand))]"
         >
           {/* Header */}
-          <div className="grid grid-cols-[1fr_1fr_1.15fr]">
-            <div className="px-3 sm:px-6 py-4 text-[9px] sm:text-xs uppercase tracking-[0.18em] font-semibold text-[color:var(--color-fg-muted)] flex items-end">
+          {/* Mobilde 2 sütun (konu başlığı satırın üstünde), sm+ 3 sütun */}
+          <div className="grid grid-cols-2 sm:grid-cols-[1fr_1fr_1.15fr]">
+            <div className="hidden sm:flex px-3 sm:px-6 py-4 text-[9px] sm:text-xs uppercase tracking-[0.18em] font-semibold text-[color:var(--color-fg-muted)] items-end">
               Karşılaştırma
             </div>
-            <div className="px-3 sm:px-6 py-4 text-[11px] sm:text-sm font-semibold text-[color:var(--color-fg-muted)] border-l border-[color:var(--color-border)] flex items-end">
+            <div className="px-4 sm:px-6 py-4 text-[12px] sm:text-sm font-semibold text-[color:var(--color-fg-muted)] sm:border-l border-[color:var(--color-border)] flex items-end">
               Eski yöntem
             </div>
             <div className="relative px-3 sm:px-6 py-4 border-l border-brand/40 bg-gradient-to-b from-brand/20 to-brand/5">
@@ -82,25 +83,25 @@ export default function Comparison() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-30px" }}
               transition={{ duration: 0.35, delay: i * 0.04 }}
-              className="grid grid-cols-[1fr_1fr_1.15fr] border-t border-[color:var(--color-border)]"
+              className="grid grid-cols-2 sm:grid-cols-[1fr_1fr_1.15fr] border-t border-[color:var(--color-border)]"
             >
               {/* Label */}
-              <div className="px-3 sm:px-6 py-3.5 sm:py-4 text-xs sm:text-sm font-semibold text-[color:var(--color-fg)] flex items-center">
+              <div className="col-span-2 sm:col-span-1 px-4 sm:px-6 pt-3.5 pb-1 sm:py-4 text-[10px] sm:text-sm uppercase sm:normal-case tracking-[0.14em] sm:tracking-normal font-semibold text-brand-soft sm:text-[color:var(--color-fg)] flex items-center">
                 {r.label}
               </div>
               {/* Old */}
-              <div className="px-3 sm:px-6 py-3.5 sm:py-4 border-l border-[color:var(--color-border)] flex items-center gap-1.5 sm:gap-2">
+              <div className="px-4 sm:px-6 pt-1.5 pb-3.5 sm:py-4 sm:border-l border-[color:var(--color-border)] flex items-start sm:items-center gap-1.5 sm:gap-2">
                 <X className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-red-400/60 flex-shrink-0" />
-                <span className="text-[11px] sm:text-sm text-[color:var(--color-fg-muted)] line-through decoration-red-400/30">
+                <span className="text-[12.5px] sm:text-sm leading-snug text-[color:var(--color-fg-muted)] line-through decoration-red-400/30">
                   {r.old}
                 </span>
               </div>
               {/* Maki — highlighted winner column */}
-              <div className="px-3 sm:px-6 py-3.5 sm:py-4 border-l border-brand/30 bg-brand/[0.06] flex items-center gap-1.5 sm:gap-2">
+              <div className="px-4 sm:px-6 pt-1.5 pb-3.5 sm:py-4 border-l border-brand/30 bg-brand/[0.06] flex items-start sm:items-center gap-1.5 sm:gap-2">
                 <span className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-emerald-500/15 flex items-center justify-center flex-shrink-0">
                   <Check className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-emerald-400" strokeWidth={3} />
                 </span>
-                <span className="text-[11px] sm:text-sm font-medium text-[color:var(--color-fg)]">
+                <span className="text-[12.5px] sm:text-sm leading-snug font-medium text-[color:var(--color-fg)]">
                   {r.maki}
                 </span>
               </div>

@@ -103,13 +103,13 @@ export default function SectorShowcase() {
           <span className="text-[10px] sm:text-xs font-medium uppercase tracking-[0.2em] text-brand-soft mb-3 block">
             Sektör çözümleri
           </span>
-          <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-[color:var(--color-fg)] tracking-[-0.02em] leading-[1.1]">
+          <h1 className="text-2xl sm:text-3xl md:text-5xl font-bold text-[color:var(--color-fg)] tracking-[-0.02em] leading-[1.1]">
             Her sektörün{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-br from-[color:var(--color-fg)] via-brand-soft to-brand">
               kendi acı noktası,
             </span>{" "}
             kendi çözümü
-          </h2>
+          </h1>
           <p className="mt-5 text-sm sm:text-base text-[color:var(--color-fg-muted)] leading-relaxed">
             Hizmet temeli aynı: 7/24 AI asistan. Sektörün gerçek derdine göre kurulur — kart üzerine tıklayın, sektörünüzün kendi sayfasını görün.
           </p>

@@ -178,7 +178,7 @@ export default function Booking() {
             </span>
           </h2>
           <p className="text-[color:var(--color-fg-muted)] max-w-xl mx-auto">
-            30 dakika içinde Makicalls&apos;ı kliniğinizin ihtiyaçlarına göre konuşalım.
+            30 dakika içinde MakiCalls&apos;ı işletmenizin ihtiyaçlarına göre konuşalım.
           </p>
         </motion.div>
 
