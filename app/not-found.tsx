@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArrowRight, Home, CalendarDays, Compass } from "lucide-react";
 import Navbar from "@/components/sections/navbar";
 import Footer from "@/components/sections/footer";
@@ -41,21 +40,21 @@ export default function NotFound() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 mb-12">
-            <Link
+            <a
               href="/"
               className="inline-flex items-center justify-center gap-2 px-7 py-3.5 min-h-[52px] rounded-full text-[15px] sm:text-base font-semibold text-white bg-gradient-to-br from-brand-soft via-brand to-brand-deep active:from-brand-deep transition-colors shadow-[0_12px_40px_-10px_rgb(var(--brand)),inset_0_1px_0_rgba(255,255,255,0.15)] ring-1 ring-inset ring-white/10"
             >
               <Home className="w-[18px] h-[18px]" />
               Ana Sayfaya Dön
-            </Link>
-            <Link
+            </a>
+            <a
               href="/#randevu"
               className="inline-flex items-center justify-center gap-2 px-7 py-3.5 min-h-[52px] rounded-full text-[15px] sm:text-base font-medium text-[color:var(--color-fg-secondary)] border border-[color:var(--color-border-strong)] hover:border-brand-soft/60 hover:text-[color:var(--color-fg)] hover:bg-brand/5 transition-all backdrop-blur-sm bg-[color:var(--color-surface)]/60"
             >
               <CalendarDays className="w-[18px] h-[18px] text-brand-soft" />
               Randevu Al
               <ArrowRight className="w-4 h-4 text-brand-soft" />
-            </Link>
+            </a>
           </div>
 
           {/* Sektör keşfi - alternatif yönlendirme */}
@@ -66,13 +65,13 @@ export default function NotFound() {
                 Belki şunu arıyordun
               </span>
             </div>
-            <Link
+            <a
               href="/sektorler"
               className="inline-flex items-center gap-2 text-sm sm:text-base text-brand-soft hover:text-white underline-offset-4 hover:underline transition-colors"
             >
               8 sektör için özel AI çözümlerini incele
               <ArrowRight className="w-4 h-4" />
-            </Link>
+            </a>
           </div>
         </div>
       </main>

@@ -73,6 +73,7 @@ export default function CookieBanner() {
                   çerez kullanıyoruz. Tercihinizi seçin —{" "}
                   <Link
                     href="/gizlilik"
+                    {...(aboveCta ? { target: "_blank", rel: "noopener" } : {})}
                     className="text-brand-soft hover:underline underline-offset-2"
                   >
                     Gizlilik Politikası
@@ -80,6 +81,7 @@ export default function CookieBanner() {
                   ve{" "}
                   <Link
                     href="/kvkk"
+                    {...(aboveCta ? { target: "_blank", rel: "noopener" } : {})}
                     className="text-brand-soft hover:underline underline-offset-2"
                   >
                     KVKK metni

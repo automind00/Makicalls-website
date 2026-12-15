@@ -1,10 +1,10 @@
 import type { KartSector } from "@/lib/kart";
 
 /** Sektöre özel örnek site görünümü (telefon çerçevesi). Kurgu işletme adıyla, "Örnek görünüm" etiketli. */
-export default function KartMockup({ s }: { s: KartSector }) {
+export default function KartMockup({ s, className = "mt-10" }: { s: KartSector; className?: string }) {
   const m = s.mock;
   return (
-    <figure className="mt-10" aria-label={`${s.name} için örnek site görünümü`}>
+    <figure className={className} aria-label={`${s.name} için örnek site görünümü`}>
       <div className="relative mx-auto w-[260px]">
         <div aria-hidden className="absolute -inset-10 rounded-full bg-violet-600/25 blur-3xl" />
         <div className="relative rounded-[38px] border border-white/15 bg-zinc-900 p-2.5 shadow-[0_30px_80px_-20px_rgba(0,0,0,.9)]">
